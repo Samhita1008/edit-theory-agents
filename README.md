@@ -6,10 +6,10 @@
 
 ![n8n](https://img.shields.io/badge/n8n-6C151E?style=for-the-badge&labelColor=6C151E&logo=n8n&logoColor=F5DABF)
 ![Groq](https://img.shields.io/badge/Groq-llama--3.3--70b-6C151E?style=for-the-badge&labelColor=6C151E)
-![Agents](https://img.shields.io/badge/agents-8-6C151E?style=for-the-badge&labelColor=6C151E)
+![Agents](https://img.shields.io/badge/agents-9-6C151E?style=for-the-badge&labelColor=6C151E)
 ![Workflows](https://img.shields.io/badge/importable%20workflows-6-6C151E?style=for-the-badge&labelColor=6C151E)
 
-**Eight n8n builds for [Edit Theory](https://github.com/Samhita1008), my AI automation practice for D2C brands and local businesses.**  
+**Nine n8n builds for [Edit Theory](https://github.com/Samhita1008), my AI automation practice for D2C brands and local businesses.**  
 Each one documents what it does, how the pipeline runs, and what broke while I built it.
 
 [Portfolio](https://edittheory-portfolio.vercel.app/) · [Concierge demo](https://edit-theory-concierge-s6ra.vercel.app) · [LinkedIn](https://linkedin.com/in/samhita-tavutu-b17b2a37b/)
@@ -36,6 +36,7 @@ Each one documents what it does, how the pipeline runs, and what broke while I b
 | 6 | [Concierge](./6-edit-theory-concierge) | Booking assistant for local businesses. Backend docs here, [frontend in its own repo](https://github.com/Samhita1008/edit-theory-concierge) | Not published |
 | 7 | [RWA Complaint and Vendor Coordination](./7-rwa-society-agent) | Complaints, vendor dispatch, resolution tracking and notices for an apartment society over Telegram, with secretary approval. [Standalone repo](https://github.com/Samhita1008/rwa-complaint-agent) | Not published |
 | 8 | [Contract Redlining](./8-contract-redlining-agent) | Reviews contracts clause by clause against a playbook, scores risk, and routes to counsel for approval. Outcome-based fee booked only after sign-off | [Published](./8-contract-redlining-agent/workflow.json) |
+| 9 | [Enquiry Assistant](./9-enquiry-assistant) | Replies to customer enquiries instantly, answers doubts from approved business information, books a call, and keeps a manager bot in the loop. Demo on Telegram, WhatsApp next | Not published |
 
 > **Start with Concierge.** It is the biggest build here: a customer-facing product with a frontend, not just an internal automation. Parts of it run in demo mode, and its README says exactly which parts.
 >
@@ -63,7 +64,7 @@ Never commit real API keys to a repo. If you export your own workflow, search th
 
 ## Not published
 
-Agents 6 and 7 (Concierge and the RWA agent) are kept private for now. Their READMEs still cover the design and the problems I solved. If you want a walkthrough, email me.
+Agents 6, 7 and 9 (Concierge, the RWA agent and the Enquiry Assistant) are kept private for now. Their READMEs still cover the design and the problems I solved. If you want a walkthrough, email me.
 
 ## Repo layout
 
@@ -77,7 +78,8 @@ edit-theory-agents/
 ├── 5-email-digest/             README + workflow.json
 ├── 6-edit-theory-concierge/    README
 ├── 7-rwa-society-agent/        README
-└── 8-contract-redlining-agent/ README + workflow.json
+├── 8-contract-redlining-agent/ README + workflow.json
+└── 9-enquiry-assistant/        README
 ```
 
 ## Stack
