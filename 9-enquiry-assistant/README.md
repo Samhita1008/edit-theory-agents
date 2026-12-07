@@ -16,7 +16,7 @@ An n8n workflow that answers a new customer enquiry straight away, including aft
 
 ## Stack
 
-n8n · Google Sheets · Google Calendar · Telegram
+n8n · Groq · Google Sheets · Google Calendar · Telegram
 
 ## Sheets
 

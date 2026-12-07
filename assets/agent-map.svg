@@ -66,7 +66,7 @@
     <!-- 9 -->
     <rect x="0" y="576" width="340" height="56" rx="8" class="b"/><text x="16" y="600" class="t">09 Enquiry Assistant</text><text x="16" y="620" class="s">Customer message on Telegram</text>
     <path d="M345 604H420" class="ar"/>
-    <rect x="425" y="576" width="150" height="56" rx="8" class="h"/><text x="500" y="609" text-anchor="middle" class="t">AI agent</text>
+    <rect x="425" y="576" width="150" height="56" rx="8" class="h"/><text x="500" y="609" text-anchor="middle" class="t">Groq</text>
     <path d="M580 604H655" class="ar"/>
     <rect x="660" y="576" width="460" height="56" rx="8" class="b"/><text x="676" y="600" class="t">Instant reply, booked call, lead logged</text><text x="676" y="620" class="s">Manager bot keeps a person in control</text>
   </g>
