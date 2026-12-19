@@ -4,7 +4,7 @@
 
 An n8n workflow that answers a new customer enquiry straight away, including after office hours, books a call, and gives the team a manager bot so a person stays in control.
 
-**Status:** Demo on Telegram, built and tested on sample data. Not piloted with a real business. A WhatsApp version is the next step. **Workflow:** not published
+**Status:** WhatsApp workflow, built and tested on sample data. Not piloted with a real business; production use requires the business's WhatsApp Business API setup. **Workflow:** not published
 
 ## What it does
 
@@ -16,7 +16,7 @@ An n8n workflow that answers a new customer enquiry straight away, including aft
 
 ## Stack
 
-n8n · Groq · Google Sheets · Google Calendar · Telegram
+n8n · Groq · Google Sheets · Google Calendar · WhatsApp
 
 ## Sheets
 
@@ -33,7 +33,7 @@ Screenshots in the portfolio use sample data only.
 
 ## Known limitations
 
-- Runs on Telegram only. WhatsApp needs the WhatsApp Business API set up first, and a business keeping its current number needs a provider that supports using the Business app and the API together.
+- Production use requires the business's WhatsApp Business API credentials and setup. If the business wants to keep using its current WhatsApp Business app number, the provider must support app and API coexistence.
 - Tested on sample data, not on real customer conversations.
 - Not tested in languages other than English.
 - The workflow file is private. Email me for a walkthrough.
