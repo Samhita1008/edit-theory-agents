@@ -1,5 +1,3 @@
-<img src="./header.svg" alt="" width="100%" />
-
 # Enquiry Assistant
 
 An n8n workflow that answers a new customer enquiry straight away, including after office hours, books a call, and gives the team a manager bot so a person stays in control.

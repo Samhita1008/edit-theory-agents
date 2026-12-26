@@ -1,28 +1,11 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Edit Theory Agents" width="100%" />
-
-<br/>
-
-![n8n](https://img.shields.io/badge/n8n-6C151E?style=for-the-badge&labelColor=6C151E&logo=n8n&logoColor=F5DABF)
-![Groq](https://img.shields.io/badge/Groq-llama--3.3--70b-6C151E?style=for-the-badge&labelColor=6C151E)
-![Agents](https://img.shields.io/badge/agents-9-6C151E?style=for-the-badge&labelColor=6C151E)
-![Workflows](https://img.shields.io/badge/importable%20workflows-6-6C151E?style=for-the-badge&labelColor=6C151E)
+# Edit Theory Agents
 
 **Nine n8n builds for [Edit Theory](https://github.com/Samhita1008), my AI automation practice for service businesses.**  
 Each one documents what it does, how the pipeline runs, and what broke while I built it.
 
 [Portfolio](https://edittheory-portfolio.vercel.app/) · [Concierge demo](https://edit-theory-concierge-s6ra.vercel.app) · [LinkedIn](https://linkedin.com/in/samhita-tavutu-b17b2a37b/)
 
-</div>
-
 ---
-
-## At a glance
-
-<div align="center">
-<img src="./assets/agent-map.svg" alt="Input, engine and output for each agent" width="100%" />
-</div>
 
 ## The agents
 
@@ -70,7 +53,6 @@ Agents 6, 7 and 9 (Concierge, the RWA agent and the Enquiry Assistant) are kept 
 
 ```
 edit-theory-agents/
-├── assets/                     banner and overview diagram
 ├── 1-content-repurposing/      README + workflow.json
 ├── 2-ai-outreach/              README + workflow.json
 ├── 3-lead-scraper/             README + workflow.json
@@ -85,11 +67,3 @@ edit-theory-agents/
 ## Stack
 
 n8n · Groq (Llama 3.3 70B) · Anthropic (Claude) · Gmail · Google Sheets · Telegram · Notion · Apify · Supadata
-
----
-
-<div align="center">
-
-Built by **Samhita** · [samhitatavutu@gmail.com](mailto:samhitatavutu@gmail.com)
-
-</div>
